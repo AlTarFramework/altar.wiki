@@ -198,9 +198,12 @@ If you see the altar running with annealing process reports, congratulations!  I
 
 Set up environments for future runs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-To run pyre/altar in the future, it will be convenient to *add* the following lines to ``${HOME}/.bash_profile`` file so that the environmental variables are automatically set once you log in or open a Terminal ::
+To run pyre/altar in the future, it will be convenient to *add* the following lines to ``${HOME}/.bashrc`` file so that the environmental variables are automatically set once you log in or open a Terminal ::
 
 
-      ## ~/.bash_profile 
+      ## ~/.bashrc 
       . ${HOME}/tools/altar.rc
+
+
+
 
