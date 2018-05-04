@@ -1,2 +1,7 @@
+AlTar is a package to solve inverse problems by Bayesian inference. 
 
+## Bayesian
+![img](https://latex.codecogs.com/svg.latex?P%28%5Ctheta%7Cd%29%20%3D%20P%28%5Ctheta%29P%28d%7C%5Ctheta%29)
+
+## Installation
 [AlTar(2.0) Installation Guide (Mac)](https://github.com/AlTarFramework/altar/wiki/AlTar(2.0)-Installation-Guide-(Mac))
