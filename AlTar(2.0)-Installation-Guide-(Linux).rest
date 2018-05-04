@@ -26,7 +26,12 @@ To compile altar/pyre, the following software or libraries are required ::
     
 It is recommended that you download the source code and compile these packages by your own. (Most systems come with older versions of python3/gcc; they won't be able to catch the pace of pyre or Michael.)
 
-More instructions will be provided. 
+Use SPACK to install required packages 
+--------------------------------------
+
+`Spack <https://spack.io/>`_ 
+
+
 
 Download config/pyre/altar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
