@@ -70,7 +70,8 @@ Create a ``config.def`` file under ``${HOME}/tools/pyre/.mm`` directory ::
 
 
       APPS_DIR = /home/geomod/apps/rhel7 ## or other directory
-
+      
+      GSL_DIR = $(APPS_DIR)/gsl
       GSL_INCDIR = $(GSL_DIR)/include
       GSL_LIBDIR = $(GSL_DIR)/lib
 
