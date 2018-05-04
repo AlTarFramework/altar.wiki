@@ -10,3 +10,5 @@ The objective of an inverse problem is to find the best model parameters (_m_) f
 
 ## Installation
 [AlTar(2.0) Installation Guide (Mac)](https://github.com/AlTarFramework/altar/wiki/AlTar(2.0)-Installation-Guide-(Mac))
+
+[AlTar(2.0) Installation Guide (Linux)](https://github.com/AlTarFramework/altar/wiki/AlTar(2.0)-Installation-Guide-(Linux))
