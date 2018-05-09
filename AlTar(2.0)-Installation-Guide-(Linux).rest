@@ -74,7 +74,7 @@ Create mm config file for pyre
 Create a ``config.def`` file under ``${HOME}/tools/pyre/.mm`` directory ::
 
 
-      APPS_DIR = /home/geomod/apps/rhel7 ## or other directory
+      APPS_DIR = /home/geomod/apps/rhel7 
       
       GSL_DIR = $(APPS_DIR)/gsl
       GSL_INCDIR = $(GSL_DIR)/include
@@ -131,7 +131,7 @@ The compiled pyre package, including python packages, shared libraries, by defau
       $ cd ${HOME}/tools
       $ rsync -r ${HOME}/tools/pyre/products/* .
 
-To set up environmental variables (different paths) for pyre, create a ``${HOME}/tools/altar.rc`` script file as follows (we name it after altar already because altar is going to be installed in ``${HOME}/tools`` as well and one script is enough to load both pyre and altar)  
+To set up environment variables (different paths) for pyre, create a ``${HOME}/tools/altar.rc`` script file as follows (we name it after altar already because altar is going to be installed in ``${HOME}/tools`` as well and one script is enough to load both pyre and altar)  
 
 :content:   `${HOME}/tools/altar.rc <https://github.com/lijun99/altar-install/blob/master/mac/altar.rc>`_
 :download link:  `altar.rc <https://raw.githubusercontent.com/lijun99/altar-install/master/mac/altar.rc>`_ 
@@ -189,7 +189,7 @@ The compiled altar package is located, by default, at ``${HOME}/tools/altar/buil
 
 A simple test
 -------------
-The ``${HOME}/tools/altar.rc`` script sets up environmental variables for both pyre and alter.  Once it is sourced, you may access them from any working directory. 
+The ``${HOME}/tools/altar.rc`` script sets up environment variables for both pyre and alter.  Once it is sourced, you may access them from any working directory. 
 
 We use the Gaussian model as a test::
 
@@ -201,9 +201,9 @@ We use the Gaussian model as a test::
 If you see the altar running with annealing process reports, congratulations!  If not, please ask for help!
 
 
-Set up environments for future runs
+Set up environment for future runs
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-To run pyre/altar in the future, it will be convenient to *add* the following lines to ``${HOME}/.bashrc`` file so that the environmental variables are automatically set once you log in or open a Terminal ::
+To run pyre/altar in the future, it will be convenient to *add* the following lines to ``${HOME}/.bashrc`` file so that the environment variables are automatically set once you log in or open a Terminal ::
 
 
       ## ~/.bashrc 
