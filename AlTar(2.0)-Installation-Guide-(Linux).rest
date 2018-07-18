@@ -65,8 +65,8 @@ Setup ``mm`` environment
 
       #### bash #####
       $ alias mm='python3 ${HOME}/tools/config/make/mm.py'
-      ##### 
-
+      #### csh/tcsh #####
+      $ alias mm 'python3 ${HOME}/tools/config/make/mm.py'
 
 Create mm config file for pyre
 ---------------------------------
