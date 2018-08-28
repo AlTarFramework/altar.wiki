@@ -185,6 +185,10 @@ To compiler pyre, simply go to ``pyre`` directory and run ``mm`` ::
 
 You may experience a ``ConnectionRefusedError: [Errno 61] Connection refused`` error in the end. This is due to that ssh-server is not enabled in your Mac (System Preferences->Sharing->Remote Login). You may safely neglect this.   
 
+If you get an error message about the tests not running correctly, you might need to change your LANG environment variable so that it reads the UTF-8 characters that Michael uses in his code::
+ 
+      setenv LANG en_US.utf-8  (for csh/tcsh)
+
 Install pyre to tools directory
 ------------------------------
 The compiled pyre package, including python packages, shared libraries, by default, is under ``${HOME}/tools/pyre/products`` directory. It is preferred to install pyre to another directory (e.g., ``${HOME}/tools``) to keep a stable working version ::
