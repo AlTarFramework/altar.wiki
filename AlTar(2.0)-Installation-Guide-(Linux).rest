@@ -32,6 +32,14 @@ Use SPACK to install required packages
 `Spack <https://spack.io/>`_ 
 
 
+Use EasyBuild to install required packages
+------------------------------------------
+Some recommended compiling options are listed here
+::
+    python3: --enable-shared
+    openmpi: --enable-shared --enable-mpi-cxx --with-cuda=${CUDA_PATH}
+    hdf5: --enable-shared --enable-cxx
+      
 
 Download config/pyre/altar
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
